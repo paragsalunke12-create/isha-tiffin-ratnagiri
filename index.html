@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ईशा घरगुती टिफिन सेवा | रत्नागिरी</title>
+  <meta name="description" content="रत्नागिरीतील ईशा घरगुती टिफिन सेवा. व्हेज टिफिन ₹90, नॉनव्हेज टिफिन ₹130. मासिक मेस सुविधा.">
+  <meta name="theme-color" content="#174b36">
+  <style>
+    :root{--green:#174b36;--green2:#236b4c;--orange:#e8893b;--cream:#fffaf2;--ink:#202820;--muted:#657168;--line:#e8e2d7;--wa:#20bd5a;--shadow:0 14px 38px rgba(28,55,39,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Devanagari","Segoe UI",sans-serif;line-height:1.65}
+    a{text-decoration:none;color:inherit}button,input,select{font:inherit}
+    .wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    .topbar{background:var(--green);color:#fff;font-size:.88rem;text-align:center;padding:7px 12px}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:46px;height:46px;display:grid;place-items:center;background:#fff0dc;border-radius:14px;font-size:26px}
+    .brand h1{font-size:1.02rem;line-height:1.25;color:var(--green);margin:0}
+    .brand small{display:block;color:var(--muted);font-size:.7rem}
+    .navlinks{display:flex;gap:16px;font-size:.9rem;font-weight:650}
+    .navright{display:flex;align-items:center;gap:8px}
+    .lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;font-weight:700;cursor:pointer;color:var(--green)}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 18px;font-weight:750;cursor:pointer}
+    .btn-green{background:var(--green);color:#fff}.btn-orange{background:var(--orange);color:#24170d}.btn-wa{background:var(--wa);color:#fff}
+    .hero{padding:56px 0;background:linear-gradient(125deg,#f8f1df,#fffaf2 55%,#f1f6e9)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:34px}
+    .eyebrow{display:inline-flex;background:#e9f2e8;color:var(--green);padding:6px 12px;border-radius:999px;font-size:.84rem;font-weight:750}
+    .hero h2{font-size:clamp(1.9rem,4vw,3.1rem);line-height:1.18;color:#183c2b;margin:14px 0 12px}
+    .hero p{color:#58645a;margin:0 0 20px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+    .photo-box{background:#fff;border:1px solid var(--line);border-radius:26px;padding:12px;box-shadow:var(--shadow);text-align:center}
+    .photo-box img{width:100%;max-height:360px;object-fit:cover;border-radius:18px;display:block}
+    section{padding:60px 0}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 26px}
+    .section-head h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:6px 0;color:#1d3829}
+    .price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:780px;margin:auto}
+    .price-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+    .price{font-size:2.2rem;font-weight:850;color:#1c3e2b;margin:8px 0}
+    .monthly{margin:20px auto 0;max-width:780px;background:#eaf3e9;border:1px solid #d6e7d5;border-radius:20px;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+    .areas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+    .area{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:.92rem}
+    .booking{background:linear-gradient(145deg,#f0f4e9,#fff7ed)}
+    .form-card{max-width:760px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{margin-bottom:12px}.field.full{grid-column:1/-1}
+    label{display:block;font-weight:750;font-size:.9rem;margin-bottom:5px;color:#33463a}
+    input,select{width:100%;border:1px solid #d9ded6;border-radius:12px;padding:11px 12px;background:#fff}
+    .estimate{background:#f5f8f1;border:1px dashed #b8cfb9;border-radius:12px;padding:12px;margin:6px 0 14px;color:var(--green);font-weight:750}
+    .notice{display:none;background:#fff0e6;border:1px solid #f0c2a3;color:#8c3d10;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-weight:650}
+    .notice.show{display:block}
+    footer{background:#173b2b;color:#eaf1e9;padding:34px 0 18px;text-align:center}
+    .float-wa{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--wa);color:#fff;border-radius:999px;padding:12px 16px;font-weight:850}
+    @media(max-width:800px){.navlinks{display:none}.hero-grid,.price-grid,.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+  </style>
+</head>
+<body>
+  <div class="topbar" data-mr="रत्नागिरी शहरात घरगुती टिफिन सेवा • रविवार साप्ताहिक सुट्टी" data-en="Homemade tiffin service in Ratnagiri • Closed Sunday">रत्नागिरी शहरात घरगुती टिफिन सेवा • रविवार साप्ताहिक सुट्टी</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">
+        <div class="logo">🍱</div>
+        <div><h1 data-mr="ईशा घरगुती टिफिन सेवा" data-en="Isha Homemade Tiffin Service">ईशा घरगुती टिफिन सेवा</h1><small>RATNAGIRI</small></div>
+      </a>
+      <nav class="navlinks">
+        <a href="#prices" data-mr="दरपत्रक" data-en="Prices">दरपत्रक</a>
+        <a href="#areas" data-mr="डिलिव्हरी क्षेत्र" data-en="Areas">डिलिव्हरी क्षेत्र</a>
+        <a href="#booking" data-mr="बुकिंग" data-en="Booking">बुकिंग</a>
+      </nav>
+      <div class="navright">
+        <button class="lang" id="langToggle" type="button">EN</button>
+        <a class="btn btn-green" href="#booking" data-mr="बुकिंग करा" data-en="Book">बुकिंग करा</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow" data-mr="🌿 घरगुती ताजे जेवण" data-en="🌿 Fresh homemade meals">🌿 घरगुती ताजे जेवण</span>
+          <h2 data-mr="घरच्या मायेची चव,<br>आता तुमच्या रोजच्या डब्यात!" data-en="Homemade taste,<br>in your everyday tiffin!">घरच्या मायेची चव,<br>आता तुमच्या रोजच्या डब्यात!</h2>
+          <p data-mr="व्हेज ₹90 आणि नॉनव्हेज ₹130. मासिक मेस सुविधा — प्रत्यक्ष डब्यांनुसार हिशोब." data-en="Veg ₹90 and Non-Veg ₹130. Monthly mess billed by actual tiffins.">व्हेज ₹90 आणि नॉनव्हेज ₹130. मासिक मेस सुविधा — प्रत्यक्ष डब्यांनुसार हिशोब.</p>
+          <div class="hero-actions">
+            <a class="btn btn-green" href="#booking" data-mr="🍱 टिफिन बुक करा" data-en="🍱 Book Tiffin">🍱 टिफिन बुक करा</a>
+            <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=918308920090" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-orange" href="tel:8308920090" data-mr="📞 कॉल करा" data-en="📞 Call">📞 कॉल करा</a>
+          </div>
+        </div>
+        <div class="photo-box">
+          <img src="ishagharuti.jpg" alt="ईशा घरगुती टिफिन सेवा" onerror="this.style.display='none';document.getElementById('photoFallback').style.display='block';">
+          <div id="photoFallback" style="display:none;padding:48px 16px;color:#174b36;font-weight:750">🍛 ईशा घरगुती टिफिन सेवा — रत्नागिरी</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices">
+      <div class="wrap">
+        <div class="section-head"><h2 data-mr="आमचे टिफिन दर" data-en="Our Prices">आमचे टिफिन दर</h2></div>
+        <div class="price-grid">
+          <div class="price-card"><strong data-mr="शाकाहारी" data-en="Vegetarian">शाकाहारी</strong><div class="price">₹90</div><p data-mr="व्हेज टिफिन / डबा" data-en="Veg Tiffin / box">व्हेज टिफिन / डबा</p></div>
+          <div class="price-card"><strong data-mr="मांसाहारी" data-en="Non-Vegetarian">मांसाहारी</strong><div class="price">₹130</div><p data-mr="नॉनव्हेज टिफिन / डबा" data-en="Non-Veg Tiffin / box">नॉनव्हेज टिफिन / डबा</p></div>
+        </div>
+        <div class="monthly">
+          <div><strong data-mr="📅 मासिक मेस सुविधा" data-en="📅 Monthly Mess">📅 मासिक मेस सुविधा</strong><p style="margin:4px 0 0" data-mr="महिन्यात घेतलेल्या प्रत्यक्ष डब्यांनुसार बिल." data-en="Billed by actual tiffins received.">महिन्यात घेतलेल्या प्रत्यक्ष डब्यांनुसार बिल.</p></div>
+          <strong data-mr="जितके डबे, तितके बिल" data-en="Pay per tiffin">जितके डबे, तितके बिल</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas" style="background:#f4f5ed">
+      <div class="wrap">
+        <div class="section-head"><h2 data-mr="डिलिव्हरी क्षेत्र" data-en="Delivery Areas">डिलिव्हरी क्षेत्र</h2></div>
+        <div class="areas">
+          <span class="area">📍 मारुती मंदिर</span>
+          <span class="area">📍 जयस्तंभ</span>
+          <span class="area">📍 नाचणे / मिरजोळे रोड</span>
+          <span class="area">📍 कारवांचीवाडी</span>
+          <span class="area">📍 कुवारबाव</span>
+          <span class="area">📍 रेल्वे स्टेशन परिसर</span>
+          <span class="area">📍 साळवी स्टॉप</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+      <div class="wrap">
+        <div class="section-head"><h2 data-mr="टिफिन बुकिंग" data-en="Tiffin Booking">टिफिन बुकिंग</h2></div>
+        <div class="form-card">
+          <div class="notice" id="formNotice"></div>
+          <form id="bookingForm">
+            <div class="form-grid">
+              <div class="field"><label for="custName" data-mr="नाव *" data-en="Name *">नाव *</label><input id="custName" required placeholder="उदा. संतोष पाटील"></div>
+              <div class="field"><label for="custPhone" data-mr="मोबाईल नंबर *" data-en="Mobile *">मोबाईल नंबर *</label><input id="custPhone" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10 अंकी नंबर"></div>
+              <div class="field full"><label for="custAddress" data-mr="पत्ता *" data-en="Address *">पत्ता *</label><input id="custAddress" required placeholder="उदा. मारुती मंदिर जवळ, रत्नागिरी"></div>
+              <div class="field"><label for="foodType" data-mr="प्रकार *" data-en="Type *">प्रकार *</label><select id="foodType"><option value="व्हेज">व्हेज — ₹90</option><option value="नॉनव्हेज">नॉनव्हेज — ₹130</option></select></div>
+              <div class="field"><label for="quantity" data-mr="डबे *" data-en="Quantity *">डबे *</label><select id="quantity"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5 किंवा अधिक</option></select></div>
+              <div class="field"><label for="mealTime" data-mr="वेळ *" data-en="Meal time *">वेळ *</label><select id="mealTime"><option value="दुपार">दुपार</option><option value="रात्र">रात्र</option></select></div>
+              <div class="field"><label for="startDate" data-mr="तारीख *" data-en="Start date *">तारीख *</label><input id="startDate" type="date" required></div>
+            </div>
+            <div class="estimate" id="estimate">अंदाजे रक्कम: ₹90</div>
+            <button class="btn btn-wa" type="submit" style="width:100%;padding:14px" data-mr="💬 WhatsApp वर बुकिंग पाठवा" data-en="💬 Send on WhatsApp">💬 WhatsApp वर बुकिंग पाठवा</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>🍱 ईशा घरगुती टिफिन सेवा · रत्नागिरी</strong>
+      <p style="margin:6px 0">📞 <a href="tel:8308920090">8308920090</a></p>
+    </div>
+  </footer>
+  <a class="float-wa" href="https://api.whatsapp.com/send?phone=918308920090" target="_blank" rel="noopener">💬 WhatsApp</a>
+
+  <script>
+    const prices = {'व्हेज':90,'नॉनव्हेज':130};
+    const foodType = document.getElementById('foodType');
+    const quantity = document.getElementById('quantity');
+    const estimate = document.getElementById('estimate');
+    const dateInput = document.getElementById('startDate');
+    const notice = document.getElementById('formNotice');
+    let lang = 'mr';
+
+    const today = new Date();
+    const ymd = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+    dateInput.min = ymd;
+    dateInput.value = ymd;
+
+    function updateEstimate(){
+      const total = prices[foodType.value] * Number(quantity.value);
+      estimate.textContent = lang === 'en' ? `Estimated order: ₹${total}` : `अंदाजे रक्कम: ₹${total}`;
+    }
+    foodType.addEventListener('change', updateEstimate);
+    quantity.addEventListener('change', updateEstimate);
+    updateEstimate();
+
+    dateInput.addEventListener('change', () => {
+      notice.classList.remove('show');
+      if (!dateInput.value) return;
+      if (new Date(dateInput.value + 'T12:00:00').getDay() === 0){
+        notice.textContent = lang === 'en' ? 'Closed on Sundays.' : 'रविवारी सेवा बंद आहे.';
+        notice.classList.add('show');
+        dateInput.value = '';
+      }
+    });
+
+    document.getElementById('bookingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const addr = document.getElementById('custAddress').value.trim();
+      const type = foodType.value;
+      const qty = quantity.value;
+      const time = document.getElementById('mealTime').value;
+      const date = dateInput.value;
+      const msg = [
+        '🍱 ईशा घरगुती टिफिन सेवा — बुकिंग',
+        `नाव: ${name}`,
+        `मोबाईल: ${phone}`,
+        `पत्ता: ${addr}`,
+        `टिफिन: ${type} x ${qty} (${time})`,
+        `तारीख: ${date}`
+      ].join('\n');
+      window.open(`https://api.whatsapp.com/send?phone=918308920090&text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      lang = lang === 'mr' ? 'en' : 'mr';
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-mr][data-en]').forEach(el => el.innerHTML = el.dataset[lang]);
+      document.getElementById('langToggle').textContent = lang === 'mr' ? 'EN' : 'मराठी';
+      updateEstimate();
+    });
+  </script>
+</body>
+</html>
